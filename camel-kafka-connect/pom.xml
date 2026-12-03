@@ -16,6 +16,8 @@
 
     <properties>
         <version.camel>3.19.0</version.camel>
+        <!-- debezium-bom manages slf4j-api to 2.0.17; root POM version.slf4j (1.7.36) is incompatible with SLF4J 2.x ServiceLoader -->
+        <version.slf4j>2.0.17</version.slf4j>
     </properties>
 
     <modules>
